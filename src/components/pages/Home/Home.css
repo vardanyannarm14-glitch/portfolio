@@ -1,0 +1,32 @@
+.home_nav-item {
+    display: flex;
+    align-items: center;
+}
+
+.home-end__text {
+    font-size: var(--16pxfont);
+    font-family: Poppins-Regular;
+}
+
+.home-end__text_m {
+    font-family: Poppins-Regular;
+    font-size: var(--14pxfont);
+    text-align: center;
+
+}
+
+.home-end__contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    transition: scale 0.3s ease, background-color 0.3s ease;
+    border-radius: 50%;
+    width: var(--48px);
+    height: var(--48px);
+}
+
+.detail-img {
+    width: var(--35px);
+    height: auto;
+}

@@ -1,0 +1,56 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Variables */
+:root {
+  --text: #101010;
+  --blue: #2575d1;
+  --gray: #f4f4f4;
+  --dark: #79797954;
+}
+
+/* Need to create website */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Poppins-Regular";
+  background: linear-gradient(-45deg, #f6fcff 0%, #d9d9d9 50%, #ffffff 100%);
+  position: relative;
+}
+
+button {
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+a {
+  color: var(--text);
+}
+
+.default-box {
+  background: linear-gradient(135deg, #d2d2d2 50%, #ffffff 100%);
+  box-shadow:
+    inset 4px 4px 2px rgba(224, 224, 224, 0.9),
+    inset 1px 1px 2px rgba(255, 255, 255, 0.6),
+
+    inset -5px -5px 2px rgba(0, 0, 0, 0.25),
+    inset -6px -6px 100px rgba(0, 0, 0, 0.25),
+    
+    6px 6px 15px rgba(0, 0, 0, 0.3),
+    3px 3px 6px rgba(0, 0, 0, 0.2);
+}

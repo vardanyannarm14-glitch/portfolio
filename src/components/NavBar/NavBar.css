@@ -1,0 +1,4 @@
+.nav-active {
+    color: var(--blue);
+    font-size: var(--16pxfont);
+}

@@ -1,0 +1,445 @@
+{
+    "home": {
+        "navMenu": [
+            {
+                "name": "Home",
+                "href": "/home",
+                "id": 1
+            },
+            {
+                "name": "Projects",
+                "href": "/projects",
+                "id": 2
+            },
+            {
+                "name": "Resume",
+                "href": "/resume",
+                "id": 3
+            },
+            {
+                "name": "Contact",
+                "href": "/contact",
+                "id": 4
+            },
+            {
+                "name": "Blog",
+                "href": "/blog",
+                "id": 5
+            }
+        ],
+        "works": [
+            {
+                "id": 6,
+                "img": "portfolio_code",
+                "title": "Web Devolopment",
+                "description": "Crafting responsive and interactive websites that meet the latest standards."
+            },
+            {
+                "id": 7,
+                "img": "portfolio_gamedev",
+                "title": "Game Devolopment",
+                "description": "Designing immersive game worlds with smooth gameplay and stunning visuals."
+            },
+            {
+                "id": 8,
+                "img": "portfolio_3d",
+                "title": "3D Modeling",
+                "description": "Crafting detailed 3D models with clean topology and realistic visuals."
+            }
+        ],
+        "contact": [
+            {
+                "id": 9,
+                "img": "portfolio_inst",
+                "href": "https://www.instagram.com/vardanyannn_6/"
+            },
+            {
+                "id": 10,
+                "img": "portfolio_mail",
+                "href": "mailto:vardanyannarm14@gmail.com"
+            },
+            {
+                "id": 11,
+                "img": "portfolio_tg",
+                "href": "https://t.me/vardanyaaannn6"
+            },
+            {
+                "id": 12,
+                "img": "portfolio_vk",
+                "href": "https://vk.com/zzzzzzzzzzzzzz99"
+            },
+            {
+                "id": 13,
+                "img": "portfolio_dc",
+                "href": "https://discord.com/users/787757839598485515"
+            }
+        ],
+        "slide": [
+            {
+                "id": 14,
+                "description": "• I am a beginner web developer with a strong passion for creating modern and visually appealing websites. I specialize in building interactive and responsive web experiences using JavaScript, and I am continuously improving my skills in front-end development."
+            },
+            {
+                "id": 15,
+                "description": "• In addition to web development, I also have experience in 3D modeling and game development, which helps me bring more creativity and uniqueness to my projects. I enjoy combining design and functionality to create engaging digital experiences."
+            },
+            {
+                "id": 16,
+                "description": "• To explore my work in more detail, you can visit the Projects section of my website, where I showcase my recent works and personal projects. Each project reflects my learning process, creativity, and dedication to improving my skills."
+            },
+            {
+                "id": 17,
+                "description": "• If you would like to get in touch with me, you can easily contact me using the links provided below. I am always open to collaboration, feedback, and new opportunities."
+            }
+        ],
+        "details": [
+            {
+                "img": "portfolio_carrer",
+                "title": "About Carrer",
+                "description": [
+                    "2023 - Started Web Development",
+                    "2024 - Learned React/JS",
+                    "2025 - 3D Modeling & Game Dev."
+                ]
+            },
+            {
+                "img": "portfolio_learning",
+                "title": "Currently Learning",
+                "description": [
+                    "React Advanced Patterns",
+                    "Next.js",
+                    "Node.js API Development"
+                ]
+            },
+            {
+                "img": "portfolio_prof",
+                "title": "GitHub Activity",
+                "description": [
+                    "React Portfolio Website",
+                    "3D Model Viewer",
+                    "JavaScript Game Prototype"
+                ]
+            },
+            {
+                "img": "portfolio_project",
+                "title": "What I Can Do",
+                "description": [
+                    "Website Development",
+                    "Interactive UI",
+                    "3D Modeling"
+                ]
+            }
+        ]
+    },
+    "projects": {
+        "blocks": [
+            {
+                "id": 18,
+                "href": "gta_work1",
+                "title": "AUDI Q8 E-tron",
+                "description": "A brand-new, modern AUDI Q8 E-Tron mod for GTA V. Fully ready for RAGE:MP, it combines low polygon and vertex counts with impressively high-quality visuals. Expertly converted from an MTA DFF file."
+            },
+            {
+                "id": 19,
+                "href": "web_work1",
+                "title": "Spacelance ReactJS",
+                "description": "Last beautiful website created using only frontend technologies. The design was taken from Figma and developed with ReactJS. The site is fully responsive for all screen sizes. It is also optimized for performance."
+            },
+            {
+                "id": 20,
+                "href": "web_work2",
+                "title": "LemonWares ReactJS",
+                "description": "A modern website built entirely with frontend. Designed in Figma and developed using ReactJS, this project is fully responsive across all devices The website is optimized for smooth performance and user experience."
+            },
+            {
+                "id": 21,
+                "href": "rage_work1",
+                "title": "RAGE:MP Optimize",
+                "description": "Recently, I worked on RFO RP, which included 150+ vehicle models. I developed a texture DLC that optimized all YTD files by removing duplicate textures. This resulted in a fully optimized and a lighter overall performance."
+            },
+            {
+                "id": 22,
+                "href": "work_js1",
+                "title": "Website JS",
+                "description": "This website was developed over a year ago, before I started working with ReactJS. It was built using only JavaScript and CSS. Although I was still in the early stages of learning JavaScript, I believe the final result turned out well."
+            },
+            {
+                "id": 23,
+                "href": "gta_work2",
+                "title": "Lamborghini URUS 2025",
+                "description": "A brand-new, modern Lamborghini URUS SE 2025 mod for GTA V. Fully ready for RAGE:MP, it combines low polygon and vertex counts with impressively high-quality visuals. Expertly converted from an MTA DFF file."
+            },
+            {
+                "id": 49,
+                "href": "gta_work3",
+                "title": "BMW X6 Commpetition",
+                "description": "A brand-new, modern BMW X6 modification for GTA V. Fully optimized for RAGE:MP, it blends low polygon and vertex counts with striking high-quality visuals. Professionally converted from an MTA DFF file."
+            },
+            {
+                "id": 50,
+                "href": "work_js4",
+                "title": "Elbakyan Education Complex",
+                "description": "When I was learning JavaScript and reached the DOM section, my teacher asked me to build a website for the Elbakyan Educational Complex without a template, and we still managed to get the result we wanted."
+            },
+            {
+                "id": 51,
+                "href": "work_js3",
+                "title": "Multi Cinema JS/CSS",
+                "description": "When I was at the final stage of JS, we were building advanced websites, and I chose this template from Figma and built it using JS. Of course, I was new to building websites with JS, but it worked out."
+            },
+            {
+                "id": 52,
+                "href": "gta_work4",
+                "title": "BMW M4 Competition",
+                "description": "When I was working at RFO RP, our vehicles needed an update, so we decided to buy DFF models and convert them into the game. As a result, we got a beautifully tuned M4 with a lot of custom modifications."
+            },
+            {
+                "id": 53,
+                "href": "gta_work5",
+                "title": "Lamborghini Huracan",
+                "description": "When I was working at RFO RP, our vehicles needed an update, so we decided to buy DFF models and convert them into the game. As a result, we got a beautifully tuned Huracan with a lot of custom modifications."
+            },
+            {
+                "id": 54,
+                "href": "work_js2",
+                "title": "Multi Cinema CSS",
+                "description": "At the final stage of CSS, we built advanced websites. I chose a Figma template and recreated it with CSS. I had already made many CSS websites, but this helped strengthen my skills even more."
+            }
+        ]
+    },
+    "resume": {
+        "skill": [
+            {
+                "id": 24,
+                "title": "Languages",
+                "text": [
+                    "JavaScript (ES6+)",
+                    "HTML5",
+                    "CSS3"
+                ]
+            },
+            {
+                "id": 25,
+                "title": "Core Skills",
+                "text": [
+                    "Responsive Web Design",
+                    "UI/UX Implementation",
+                    "Performance Optimization",
+                    "Component-Based Architecture"
+                ]
+            },
+            {
+                "id": 26,
+                "title": "Frameworks & Libraries",
+                "text": [
+                    "React.js",
+                    "Swiper.JS"
+                ]
+            }
+        ],
+        "info": [
+            {
+                "id": 27,
+                "title": "Education",
+                "listItem": [
+                    "Benjamin Zhamkochyan High School No. 119",
+                    "Yerevan, Armenia",
+                    "Field of Study: Information Technology / Programming"
+                ]
+            },
+            {
+                "id": 28,
+                "title": "Strengths",
+                "listItem": [
+                    "• Fast learner and highly adaptable",
+                    "• Strong problem-solving skills",
+                    "• Attention to detail",
+                    "• Creative and analytical thinking",
+                    "• Passion for continuous improvement"
+                ]
+            },
+            {
+                "id": 29,
+                "title": "Languages",
+                "listItem": [
+                    "• Armenian — Native",
+                    "• Russian — Intermediate",
+                    "• English — Intermediate (technical proficiency)"
+                ]
+            },
+            {
+                "id": 30,
+                "title": "Additional Information",
+                "listItem": [
+                    "• Interested in Web Performance & Optimization",
+                    "• Passionate about clean UI and smooth UX",
+                    "• Constantly learning new technologies and best practices"
+                ]
+            }
+        ]
+    },
+    "contact": {
+        "details": [
+            {
+                "id": 35,
+                "text": "Web Development (React, Frontend, UI/UX)"
+            },
+            {
+                "id": 36,
+                "text": "Portfolio & Landing Pages"
+            },
+            {
+                "id": 37,
+                "text": "Performance Optimization"
+            },
+            {
+                "id": 38,
+                "text": "Creative Ideas & Collaborations"
+            }
+        ],
+        "info": {
+            "how": [
+                {
+                    "id": 39,
+                    "text": "Understanding your idea and goals  "
+                },
+                {
+                    "id": 40,
+                    "text": "Planning and structuring the project"
+                },
+                {
+                    "id": 41,
+                    "text": "Designing clean and modern UI"
+                },
+                {
+                    "id": 42,
+                    "text": "Developing fast and responsive features"
+                },
+                {
+                    "id": 43,
+                    "text": "Testing and optimizing performance"
+                },
+                {
+                    "id": 44,
+                    "text": "Delivering a polished final product"
+                }
+            ],
+            "why": [
+                {
+                    "id": 45,
+                    "text": "Clean and maintainable code"
+                },
+                {
+                    "id": 46,
+                    "text": "Attention to detail"
+                },
+                {
+                    "id": 47,
+                    "text": "Fast communication"
+                },
+                {
+                    "id": 48,
+                    "text": "Modern technologies (React, JS, CSS)"
+                },
+                {
+                    "id": 49,
+                    "text": "Performance-first mindset"
+                }
+            ],
+            "ava": [
+                {
+                    "id": 50,
+                    "text": "I am currently available for freelance work and collaborations."
+                },
+                {
+                    "id": 51,
+                    "text": "Open to both short-term and long-term projects."
+                }
+            ],
+            "cta": [
+                {
+                    "id": 52,
+                    "text": "Don’t hesitate to reach out."
+                },
+                {
+                    "id": 53,
+                    "text": "Let’s turn your idea into something real."
+                }
+            ]
+        },
+        "links": [
+            {
+                "id": 44,
+                "img": "portfolio_inst",
+                "href": "https://www.instagram.com/vardanyannn_6/",
+                "text": "Instagram",
+                "hrefView": "@vardanyannn_6"
+            },
+            {
+                "id": 45,
+                "img": "portfolio_mail",
+                "href": "mailto:vardanyannarm14@gmail.com",
+                "text": "Gmail",
+                "hrefView": "vardanyannarm14@gmail.com"
+            },
+            {
+                "id": 46,
+                "img": "portfolio_tg",
+                "href": "https://t.me/vardanyaaannn6",
+                "text": "Telegram",
+                "hrefView": "@vardanyaaannn6"
+            },
+            {
+                "id": 47,
+                "img": "portfolio_vk",
+                "href": "https://vk.com/zzzzzzzzzzzzzz99",
+                "text": "VK",
+                "hrefView": "armennn99"
+            },
+            {
+                "id": 48,
+                "img": "portfolio_dc",
+                "href": "https://discord.com/users/787757839598485515",
+                "text": "Discord",
+                "hrefView": "ryzusPEEK"
+            }
+        ]
+    },
+    "blog": {
+        "find": [
+            {
+                "id": 100,
+                "title": "What you’ll find here:",
+                "description": [
+                    "Frontend development tips (React, JavaScript, CSS)",
+                    "UI/UX design ideas and improvements",
+                    "Performance optimization techniques",
+                    "Real project breakdowns",
+                    "Coding experiments and learning notes"
+                ]
+            }
+        ],
+        "posts": [
+            {
+                "id": 100,
+                "title": "How I Build Fast React Applications",
+                "description": "In this post I explain my approach to building optimized React apps, focusing on performance, clean structure, and reusable components."
+            },
+            {
+                "id": 101,
+                "title": "CSS Tips for Better UI Design",
+                "description": "Simple CSS techniques that can dramatically improve your UI, including spacing, shadows, and layout structure."
+            },
+            {
+                "id": 102,
+                "title": "Why Clean Code Matters",
+                "description": "Writing clean and readable code is not just a habit — it’s a skill that improves scalability and teamwork."
+            },
+            {
+                "id": 103,
+                "title": "More articles coming soon...",
+                "description": "I am actively working on new posts about frontend development, performance tricks, and real-world project experiences."
+            }
+        ]
+    }
+}

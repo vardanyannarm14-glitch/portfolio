@@ -1,0 +1,73 @@
+/* Screen layouts */
+@media (min-width: 1600px) {
+    [class*=__container] {
+        width: 1440px;
+        margin-inline: auto;
+    }
+
+    :root {
+        /* font sizes */
+        --12pxfont: 12px;
+        --14pxfont: 14px;
+        --16pxfont: 16px;
+        --18pxfont: 18px;
+        --20pxfont: 20px;
+        --24pxfont: 24px;
+        --30pxfont: 30px;
+        --48pxfont: 48px;
+
+        /* box sizes */
+        --10px: 10px;
+        --12px: 12px;
+        --14px: 14px;
+        --16px: 16px;
+        --20px: 20px;
+        --24px: 24px;
+        --30px: 30px;
+        --32px: 32px;
+        --35px: 35px;
+        --48px: 48px;
+        --300px: 300px;
+    }
+}
+
+@media (max-width: 1600px) {
+    :root {
+        /* font sizes */
+        --12pxfont: clamp(8px, 0.75vw, 12px);
+        --14pxfont: clamp(10px, 0.87vw, 14px);
+        --16pxfont: clamp(12px, 1vw, 16px);
+        --18pxfont: clamp(14px, 1.125vw, 18px);
+        --20pxfont: clamp(16px, 1.25vw, 20px);
+        --24pxfont: clamp(20px, 1.5vw, 24px);
+        --30pxfont: clamp(24px, 1.87vw, 30px);
+        --48pxfont: clamp(30px, 3vw, 48px);
+
+        /* box sizes */
+        --10px: clamp(2px, 0.625vw, 10px);
+        --12px: clamp(4px, 0.75vw, 12px);
+        --14px: clamp(6px, 0.87vw, 14px);
+        --16px: clamp(8px, 1vw, 16px);
+        --20px: clamp(14px, 1.25vw, 20px);
+        --24px: clamp(18px, 1.5vw, 24px);
+        --30px: clamp(10px, 1.87vw, 30px);
+        --32px: clamp(12px, 2vw, 32px);
+        --35px: clamp(18px, 2.18vw, 35px);
+        --48px: clamp(26px, 3vw, 48px);
+        --125px: clamp(80px, 7.81vw, 125px);
+        --300px: clamp(160px, 18.75vw, 300px);
+    }
+
+    [class*=__container] {
+        width: clamp(300px, 90vw, 1440px);
+        margin-inline: auto;
+    }
+
+}
+
+@media (max-width: 500px) {
+    [class*=__container] {
+        width: 85vw;
+        margin-inline: auto;
+    }
+}

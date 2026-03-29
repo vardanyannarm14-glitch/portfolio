@@ -1,0 +1,19 @@
+.personal-box_text,
+.profile-description {
+    font-size: var(--16pxfont);
+}
+
+.personal-box_title,
+.profile-title {
+    font-size: var(--18pxfont);
+}
+
+.resume-item {
+    padding: var(--24px);
+    border-radius: 12px;
+    width: 100%;
+}
+
+.profile-description {
+    margin-block: var(--10px);
+}

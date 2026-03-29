@@ -1,0 +1,65 @@
+/* Hover Effect */
+@media (hover :hover) {
+    .nav-menu__href:hover {
+        color: var(--blue);
+    }
+
+    .home-end__contact:hover {
+        background-color: #5e5e5e31;
+    }
+
+    .home-end__contact:hover .no-rotation {
+        scale: 0.85;
+    }
+
+    .nav-menu__href:hover::before,
+    .nav-menu__href:hover::after {
+        width: 50%;
+    }
+
+    .href-box__link:hover {
+        color: var(--blue);
+    }
+
+    .swiper-button:hover {
+        background: linear-gradient(135deg, #cfcfcf, #ffffff);
+
+        box-shadow:
+            inset 6px 6px 10px rgba(0, 0, 0, 0.4),
+            inset -6px -6px 10px rgba(255, 255, 255, 1),
+            inset 0 0 15px rgba(0, 0, 0, 0.25);
+    }
+
+    .home-end__text:hover {
+        text-decoration: underline;
+    }
+}
+
+.slide-def__text {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.4s ease;
+}
+
+/* Երբ slide-ը ակտիվ է */
+.swiper-slide-active .slide-def__text {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Optional delay for nice stagger effect */
+.swiper-slide-active .slide-def__text:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.swiper-slide-active .slide-def__text:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.swiper-slide-active .slide-def__text:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.swiper-slide-active .slide-def__text:nth-child(4) {
+    transition-delay: 0.4s;
+}

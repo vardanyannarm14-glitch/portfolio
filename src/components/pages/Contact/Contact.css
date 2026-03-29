@@ -1,0 +1,40 @@
+.info-box {
+    margin-bottom: var(--16px);
+    display: flex;
+    flex-direction: column;
+    gap: var(--24px);
+}
+
+.contact-text,
+.href-box__text {
+    font-size: var(--16pxfont);
+}
+
+.contact {
+    margin-bottom: var(--48px);
+}
+
+.contact-title {
+    font-family: "Poppins-Medium";
+    font-size: var(--18pxfont);
+}
+
+.href-box {
+    display: flex;
+    gap: 5px;
+}
+
+.start, .end {
+    display: flex;
+    align-items: center;
+}
+
+.start {
+    gap: var(--10px);
+}
+
+.contact-link-box {
+    display: flex;
+    flex-direction: column;
+    gap: var(--10px);
+}
